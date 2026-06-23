@@ -1,0 +1,4 @@
+CAN_ID,Signal,StartBit,Length,Factor,Offset,Unit
+100,EngineSpeed,0,16,0.25,0,RPM
+101,VehicleSpeed,0,8,1,0,km/h
+102,EngineTemp,0,8,1,-40,C
